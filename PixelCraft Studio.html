@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PixelCraft Studio</title>
+<meta name="claude:search" content="A black and champagne-gold portfolio site for PixelCraft Studio, an AI-assisted website design service. It presents the services, a demonstration restaurant website and contact placeholders.">
+<meta name="theme-color" content="#080807">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;500&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080807;--card:#121110;--gold:#d9c092;--text:#f1ece2;--mute:#a9a296;--line:#d9c09233;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--text);font:300 17px/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.bar{position:fixed;z-index:5;top:0;left:0;right:0;padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;background:#080807f5;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.logo{font:20px Marcellus,Georgia,serif;display:flex;align-items:center;gap:10px;min-height:44px}
+.logo i{width:14px;height:14px;background:var(--gold);box-shadow:8px -8px 0 -3px var(--gold)}
+#burger{width:44px;height:44px;border:0;background:none;color:var(--gold);font-size:24px}
+#links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:8px 20px 16px;border-bottom:1px solid var(--line)}
+#links.open{display:block}
+#links a{display:flex;align-items:center;min-height:46px}
+section,footer{max-width:1100px;margin:auto;padding:72px 20px}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:110px}
+.tag{color:var(--gold);font-size:13px;letter-spacing:.22em;margin-bottom:22px}
+h1{font-size:clamp(2.7rem,9vw,6.2rem);max-width:12em}
+h1 span{color:var(--gold)}
+.lead{max-width:38ch;margin:24px 0 32px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;align-self:flex-start;min-height:48px;padding:0 26px;border:1px solid var(--gold);color:var(--gold);transition:.3s}
+.btn:hover{background:var(--gold);color:var(--bg)}
+h2{font-size:clamp(2rem,5.5vw,3.4rem);margin-bottom:28px}
+.intro{max-width:56ch;font-size:1.15rem}
+.grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);list-style:none;padding:0}
+.grid li{background:var(--bg);padding:28px 24px;transition:background .3s}
+.grid li:hover{background:var(--card)}
+h3{font-size:1.45rem;color:var(--gold);margin-bottom:8px}
+.grid p{color:var(--mute)}
+.work{border:1px solid var(--line);background:var(--card);display:grid}
+.shot{aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;background:radial-gradient(circle at 70% 30%,#8a5a2a66,transparent 55%),#070605;font:clamp(2.4rem,9vw,4rem)/1 Marcellus,serif;text-transform:uppercase}
+.shot em{font-size:.45em;text-transform:none;color:var(--gold)}
+.info{padding:28px 24px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.badge{align-self:flex-start;background:var(--gold);color:var(--bg);padding:3px 12px;font-size:13px;font-weight:500}
+.contact{display:grid;gap:14px}
+.contact>*{border:1px solid var(--line);padding:20px;overflow-wrap:anywhere}
+.contact small{display:block;color:var(--gold)}
+footer{border-top:1px solid var(--line);padding-block:32px;color:var(--mute);font-size:14px}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.rv.on,.rv:focus-within{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.hero>*{animation:up .8s both}.hero>:nth-child(2){animation-delay:.1s}.hero>:nth-child(n+3){animation-delay:.22s}
+@media(min-width:760px){#burger{display:none}#links{display:flex;gap:30px;position:static;padding:0;border:0}.grid{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}.work{grid-template-columns:1.3fr 1fr}.contact{grid-template-columns:1fr 1fr}section,footer{padding-inline:40px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="Main"><a class="logo" href="#top"><i aria-hidden="true"></i>PixelCraft Studio</a>
+<button id="burger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="links">☰</button>
+<div id="links"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#why">Why us</a><a href="#contact">Contact</a></div></nav>
+<main>
+<section class="hero" id="top">
+<p class="tag">DESIGN • DEVELOP • GROW</p>
+<h1>PixelCraft Studio builds websites worth <span>a second look.</span></h1>
+<p class="lead">Premium, mobile-friendly website design, shaped around your business.</p>
+<a class="btn" href="#work">View our demo project</a>
+</section>
+<section id="about"><h2>About the studio</h2><p class="intro">PixelCraft Studio is an AI-assisted website design service. AI tools help with drafting and building; the direction is shaped around your brand, your content and your feedback.</p></section>
+<section id="services"><h2>Services</h2><ul class="grid">
+<li><h3>Restaurant Websites</h3><p>Present your menu, atmosphere, hours and location.</p></li>
+<li><h3>Hotel Websites</h3><p>Showcase rooms, amenities and the experience of staying with you.</p></li>
+<li><h3>Business Websites</h3><p>Explain who you are, what you offer and how to reach you.</p></li>
+<li><h3>Landing Pages</h3><p>One focused page for a product, offer or event.</p></li></ul></section>
+<section id="work"><h2>Portfolio</h2><article class="work">
+<div class="shot" aria-hidden="true">Royal Bites<em>a table set for the evening</em></div>
+<div class="info"><span class="badge">Demonstration project</span><h3>Royal Bites</h3>
+<p>A concept website for a fine-dining restaurant, not made for a real client. It has sample content, image placeholders and a demo-only reservation form.</p>
+<a class="btn" href="https://claude.ai/artifact/4Azya4R7jhR61jJbLbuNCF" target="_blank" rel="noopener">Open the demo</a></div></article></section>
+<section id="why"><h2>Why choose us</h2><ul class="grid three">
+<li><h3>Modern design</h3><p>Clean layouts and considered typography that let your content lead.</p></li>
+<li><h3>Mobile responsive</h3><p>Layouts designed for phones first, then tablets and desktops.</p></li>
+<li><h3>Customized solutions</h3><p>Pages and content planned around what your business needs.</p></li></ul></section>
+<section id="contact"><h2>Start a conversation</h2><div class="contact">
+<div id="email"><small>Email</small><span>[your-email@example.com] · placeholder</span></div>
+<div id="whatsapp"><small>WhatsApp</small><span>[+880 1XXX-XXXXXX] · placeholder</span></div></div></section>
+</main>
+<footer>PixelCraft Studio · DESIGN • DEVELOP • GROW</footer>
+<script>
+// Replace these with real details. WhatsApp: digits only, with country code.
+const CONTACT={email:'',whatsapp:''};
+function link(id,value,href,label){if(!value)return;const a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener';a.textContent=label;document.querySelector('#'+id+' span').replaceChildren(a)}
+link('email',CONTACT.email,'mailto:'+CONTACT.email,CONTACT.email);
+link('whatsapp',CONTACT.whatsapp,'https://wa.me/'+CONTACT.whatsapp,'+'+CONTACT.whatsapp);
+const b=document.getElementById('burger'),l=document.getElementById('links');
+function nav(o){l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close navigation':'Open navigation');b.textContent=o?'✕':'☰'}
+b.onclick=()=>nav(!l.classList.contains('open'));
+document.addEventListener('click',e=>{if(e.target!==b&&(!e.target.closest('.bar')||e.target.closest('a')))nav(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){nav(false);b.focus()}});
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('section h2,.intro,.grid li,.work,.contact').forEach(el=>{el.classList.add('rv');io.observe(el)})}
+</script>
+</body>
+</html>
